@@ -5,7 +5,7 @@
 A high-energy, dark-themed fitness website designed to convert visitors into members. Built with a focus on bold typography, clear pricing, and a seamless user experience.
 
 ## 🔗 Live Demo
-**[View the Live Website Here](https://iron-gym-fitness.netlify.app)** *(Change this to your actual Netlify link)*
+**[View the Live Website Here](https://iron-gym-fitness.netlify.app/)** 
 
 ## 📸 Screenshots
 
