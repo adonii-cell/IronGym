@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Iron Gym</title>
+    <link rel="stylesheet" href="Gym.css">
+    <link rel="icon" href="im/simple.png">   
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <a href="index.html">       
+                <img src="im/Black and White Modern Fitness Club Logo.png" alt="logo" width="100px" height="auto">
+            </a>
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="Memberships.html">Memberships</a>
+            <a href="trainers.html">Trainer</a>
+            <a href="about.html">About</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+      
+    <section class="c-head">
+        <div class="container">
+            <h1>Get In <span>TOUCH</span></h1>
+            <p>Have a question? We'd love to hear from you</p>
+        </div>
+    </section>
+
+    <!-- NEW 2-COLUMN LAYOUT -->
+    <section class="contact-layout">
+        <div class="container contact-grid">
+
+            <!-- LEFT: THE FORM -->
+<div class="c-form">
+    <!-- This wrapper allows us to hide the header and form together -->
+    <div id="form-content">
+        <div class="form-head">
+            <h2>Send Us a <span>Message</span></h2>
+            <p>Fill out the form and we'll get back to you soon.</p>
+        </div>
+
+        <!-- Notice how the form tag is open here... -->
+        <form class="o-form" id="gym-contact-form" action="https://hook.eu1.make.com/qguhxjnyxjsimdwqe8hzc4w68ch8d5pv" method="POST" target="hidden_iframe" onsubmit="document.getElementById('form-content').style.display='none'; document.getElementById('gym-form-success').style.display='block';">
+            
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="firstname">First Name</label>
+                    <input type="text" name="firstname" id="firstname" placeholder="Adoni" required>
+                </div>
+                <div class="form-group">
+                    <label for="lastname">Last Name</label>
+                    <input type="text" name="lastname" id="lastname" placeholder="Temesgen" required>
+                </div>
+            </div>
+
+            <div class="form-row">
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="adonitemesgen@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="phone">Phone</label>
+                    <input type="tel" name="phone" id="phone" placeholder="(555) 123-4567" required>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="subject">Subject</label>
+                <select name="subject" id="subject" required>
+                    <option value="">--Select a Topic--</option>
+                    <option value="Membership">Membership Question</option>
+                    <option value="Personal Training">Personal Training</option>
+                    <option value="Group Classes">Group Classes</option>
+                    <option value="Other">Other</option>
+                </select>
+            </div>
+
+            <div class="form-group">
+                <label>Choose Package <span class="hint">(Optional)</span></label>
+                <div class="package-grid">
+                    <!-- I capitalized the values (Basic, Premium) for cleaner Telegram messages -->
+                    <label class="package-op" for="pkg-basic">
+                        <input type="radio" id="pkg-basic" name="package" value="Basic">
+                        <span>Basic</span>
+                        <strong>$25/mo</strong>
+                    </label>
+
+                    <label class="package-op" for="pkg-premium">
+                        <input type="radio" id="pkg-premium" name="package" value="Premium">
+                        <span>Premium</span>
+                        <strong>$50/mo</strong>
+                    </label>
+
+                    <label class="package-op" for="pkg-elite">
+                        <input type="radio" id="pkg-elite" name="package" value="Elite">
+                        <span>Elite</span>
+                        <strong>$79/mo</strong>
+                    </label>
+
+                    <label class="package-op" for="pkg-notsure">
+                        <input type="radio" id="pkg-notsure" name="package" value="Not sure yet">
+                        <span>Not sure yet</span>
+                    </label>
+                </div>
+            </div>
+
+            <div class="form-group">
+                <label for="message">Message</label>
+                <textarea name="message" id="message" placeholder="Tell us how we can help..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">Submit</button>
+
+        </form> <!-- Form closes AFTER all the inputs -->
+    </div>
+
+    <!-- Hidden iframe to stop the page from redirecting to Make.com -->
+    <iframe name="hidden_iframe" id="hidden_iframe" style="display:none;"></iframe>
+
+    <!-- Success Message (Hidden by default) -->
+    <div id="gym-form-success" style="display: none; text-align: center; padding: 40px 20px;">
+        <h3 style="font-family: 'Playfair Display', serif; font-size: 32px; color: #ffffff; margin-bottom: 15px;">Message Sent!</h3>
+        <p style="color: #999; font-size: 16px;">Thank you for reaching out. We will get back to you within 24 hours.</p>
+    </div>
+
+</div>
+
+   
+
+            <!-- RIGHT: THE INFO CARDS -->
+            <div class="contact-card">
+                <div class="con-grid">
+                    <div class="con-card">
+                        <div class="con-icon">📍</div>
+                        <h3>Location</h3>
+                        <p>123 Fitness St</p>
+                        <p>Los Angeles, CA 90001</p>
+                    </div>
+
+                    <div class="con-card">
+                        <div class="con-icon">📞</div>
+                        <h3>Phone</h3>
+                        <p>(555) 123-4567</p>
+                        <p>Mon - Sun, 24/7</p>
+                    </div>
+
+                    <div class="con-card">
+                        <div class="con-icon">✉️</div>
+                        <h3>Email</h3>
+                        <p>info@irongym.com</p>
+                        <p>We reply within 24h</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="cta">
+        <div class="container">
+            <h2>Ready to Join?</h2>
+            <p>Skip the form — sign up for a membership today</p>
+            <a href="Memberships.html" class="btn">View Packages</a>
+        </div>
+    </section>
+
+    <section class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="f-col">
+                    <h3>IRONGYM</h3>
+                    <p>Train hard. Stay strong. Be unstoppable.</p>
+                </div>
+
+                <div class="f-col">
+                    <h4>Quick Links</h4>
+                    <a href="index.html">Home</a>
+                    <a href="Memberships.html">Memberships</a>
+                    <a href="trainers.html">Trainers</a>
+                    <a href="about.html">About</a>
+                    <a href="contact.html">Contact</a>
+                </div>
+
+                <div class="f-col">
+                    <h4>Contact</h4>
+                    <p>📍 123 Fitness St</p>
+                    <p>📞 (555) 123-4567</p>
+                    <p>✉️ info@irongym.com</p>
+                </div>
+            </div>
+
+            <div class="bottom">
+                <p>© 2026 IronGym. All rights reserved.</p>
+            </div>
+        </div>
+    </section>
+   
+    <!-- FIXED SCRIPT TAG -->
+    <script src="k.js"></script>
+
+</body>
+</html>
